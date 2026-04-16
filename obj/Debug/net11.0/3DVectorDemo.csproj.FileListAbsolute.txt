@@ -1,0 +1,14 @@
+C:\Repo\NETCORE\Konsol\3DVectorDemo\bin\Debug\net11.0\3DVectorDemo.exe
+C:\Repo\NETCORE\Konsol\3DVectorDemo\bin\Debug\net11.0\3DVectorDemo.deps.json
+C:\Repo\NETCORE\Konsol\3DVectorDemo\bin\Debug\net11.0\3DVectorDemo.runtimeconfig.json
+C:\Repo\NETCORE\Konsol\3DVectorDemo\bin\Debug\net11.0\3DVectorDemo.dll
+C:\Repo\NETCORE\Konsol\3DVectorDemo\bin\Debug\net11.0\3DVectorDemo.pdb
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\3DVectorDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\3DVectorDemo.AssemblyInfoInputs.cache
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\3DVectorDemo.AssemblyInfo.cs
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\3DVectorDemo.csproj.CoreCompileInputs.cache
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\3DVectorDemo.dll
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\refint\3DVectorDemo.dll
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\3DVectorDemo.pdb
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\3DVectorDemo.genruntimeconfig.cache
+C:\Repo\NETCORE\Konsol\3DVectorDemo\obj\Debug\net11.0\ref\3DVectorDemo.dll
